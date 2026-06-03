@@ -1,0 +1,11 @@
+numbers = [10, 20, 30, 40, 50]
+
+# Create an iterator
+it = iter(numbers)
+
+# Access elements using next()
+print(next(it))
+print(next(it))
+print(next(it))
+print(next(it))
+print(next(it))
